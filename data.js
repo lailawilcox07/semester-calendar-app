@@ -303,9 +303,12 @@
       ], crunch:true },
 
     { id:"w8", label:"Wk 8 · Nov 2 ⚑", range:"Nov 2–8", dates:weekDates(2026,10,2),
-      note:"<b>Three graded items inside 3 days:</b> the COGS 100 Memory Test (Nov 2 — window's been open since Oct 26), MATH 225 Quiz 4 (Nov 5), and the <b>BIOL 102 Midterm (Sat Nov 7, 11am–1pm)</b>. Saturday afternoon is recovery, not study time.",
+      note:"<b>Four graded items inside 3 days:</b> the COGS 100 Memory Test and PHYS 242 Problem Set 5 (both Nov 2 — the Memory Test window's been open since Oct 26), MATH 225 Quiz 4 (Nov 5), and the <b>BIOL 102 Midterm (Sat Nov 7, 11am–1pm)</b>. Saturday afternoon is recovery, not study time.",
       due:{
-        Mon:[{text:"COGS 100 Memory Test due (window open since Oct 26)", weight:5}],
+        Mon:[
+          {text:"COGS 100 Memory Test due (window open since Oct 26)", weight:5},
+          {text:"PHYS 242 Problem Set 5 due", weight:2},
+        ],
         Sat:[{text:"BIOL 102 MIDTERM · 11am–1pm", weight:20}],
         Fri:[
           {text:"MATH 225 Assignment 7 due (ungraded practice)", weight:5, graded:false},
@@ -321,7 +324,7 @@
     { id:"w9", label:"Wk 9 · Nov 9", range:"Nov 9–15", dates:weekDates(2026,10,9),
       note:"PHYS Quiz 2 (Wed tutorial) falls this week.",
       due:{
-        Mon:[{text:"PHYS 242 Problem Set 5 due", weight:2}],
+        Mon:[{text:"PHYS 242 Problem Set 6 due", weight:2}],
         Fri:[
           {text:"MATH 225 Assignment 8 due (ungraded practice)", weight:5, graded:false},
         ],
@@ -335,7 +338,7 @@
     { id:"w10", label:"Wk 10 · Nov 16", range:"Nov 16–22", dates:weekDates(2026,10,16),
       note:"MATH 225 Quiz 5 lands the same day (Thu Nov 19) as BIOL Pre-Lab Quiz #4 — a real collision even though the week looks light otherwise. BIOL Lecture Quiz 3 also opens this week (window Mon Nov 16 – Fri Nov 20).",
       due:{
-        Mon:[{text:"PHYS 242 Problem Set 6 due", weight:2}],
+        Mon:[{text:"PHYS 242 Problem Set 7 due", weight:2}],
         Thu:[{text:"BIOL Pre-Lab Quiz #4 due (Lab 4A)", weight:2}],
         Fri:[
           {text:"BIOL Lecture Quiz 3 due (window open since Nov 16)", weight:5},
@@ -350,7 +353,7 @@
     { id:"w11", label:"Wk 11 · Nov 23 ⚑", range:"Nov 23–29", dates:weekDates(2026,10,23),
       note:"<b>Hardest week of the term.</b> PHYS Quiz 3 (Wed), MATH 112 Quiz 3 &amp; COGS 100 Quiz 2 both Thu, then Fri brings the COGS tutorial (time TBC) plus its Finite State Machine and Logical Models assignment due same-day (no separate window, unlike the Memory Test), BIOL Lab 4B in-person, BIOL DSMs due Sat. Start review for the Nov 25–26 assessments the weekend before — there isn't enough room inside this week alone. <b>Therapy moves to Tuesday this week</b>, 3:10–4:10pm, instead of its usual Wednesday slot.",
       due:{
-        Mon:[{text:"PHYS 242 Problem Set 7 due", weight:2}],
+        Mon:[{text:"PHYS 242 Problem Set 8 due", weight:2}],
         Fri:[
           {text:"COGS 100 tutorial (time TBC)", weight:0},
           {text:"COGS 100 Finite State Machine and Logical Models due (same day, no separate window)", weight:5},
@@ -378,7 +381,7 @@
     { id:"w12", label:"Wk 12 · Nov 30", range:"Nov 30–Dec 4", dates:weekDates(2026,10,30),
       note:"MATH 225 Quiz 6 (Dec 3, the last one — best 4 of 6 count) lands right before BIOL closes out its term work: Lecture Quiz 4 (Fri) and the final DSM batch (Sat). Final exam dates should be posted on SOLUS by now — once confirmed, come back and block review time in the Sunday planning slot. <b>Both sports are done for the season</b> — Ultimate ended Nov 29 and Volleyball ended Nov 27, so neither Sunday (Dec 6) nor Thursday (Dec 3) has a game anymore; both revert to the pre-season evening routine.",
       due:{
-        Mon:[{text:"PHYS 242 Problem Set 8 due", weight:2}],
+        Mon:[{text:"PHYS 242 Problem Set 9 due", weight:2}],
         Fri:[
           {text:"BIOL Lecture Quiz 4 due", weight:5},
           {text:"MATH 225 Assignment 11 due (ungraded practice)", weight:5, graded:false},
@@ -530,6 +533,7 @@
     "due-w4-Mon-0": PHYS_PS_TASKS,
     "due-w5-Mon-0": PHYS_PS_TASKS,
     "due-w6-Mon-0": PHYS_PS_TASKS,
+    "due-w8-Mon-1": PHYS_PS_TASKS,
     "due-w9-Mon-0": PHYS_PS_TASKS,
     "due-w10-Mon-0": PHYS_PS_TASKS,
     "due-w11-Mon-0": PHYS_PS_TASKS,
@@ -816,10 +820,11 @@
         { label:"Problem Set 2", dueId:"due-w4-Mon-0", grade:75 },
         { label:"Problem Set 3", dueId:"due-w5-Mon-0", grade:0 },
         { label:"Problem Set 4", dueId:"due-w6-Mon-0", grade:75 },
-        { label:"Problem Set 5", dueId:"due-w9-Mon-0" },
-        { label:"Problem Set 6", dueId:"due-w10-Mon-0" },
-        { label:"Problem Set 7", dueId:"due-w11-Mon-0" },
-        { label:"Problem Set 8", dueId:"due-w12-Mon-0" },
+        { label:"Problem Set 5", dueId:"due-w8-Mon-1" },
+        { label:"Problem Set 6", dueId:"due-w9-Mon-0" },
+        { label:"Problem Set 7", dueId:"due-w10-Mon-0" },
+        { label:"Problem Set 8", dueId:"due-w11-Mon-0" },
+        { label:"Problem Set 9", dueId:"due-w12-Mon-0" },
       ]},
       { name:"Participation", items:[
         { label:"Participation", weight:5 },
@@ -856,7 +861,8 @@
     // Nov 14-19 retired (Update 3, Nov 20): none of that week's tasks got
     // done, so rather than let them all pile up as carry-forward, the
     // content got rescheduled into the Nov 20+ entries below instead. The
-    // three items that WERE done (MATH 225 Quiz 5, PHYS Problem Set 6,
+    // three items that WERE done (MATH 225 Quiz 5, the PHYS Problem Set
+    // due Nov 16 (now "Problem Set 7" after the Nov 28 renumbering),
     // BIOL DSMs 16-17) are tracked on their real DEADLINES entries, not
     // here — nothing to delete for those.
     "2026-11-20": { focus:"BIOL102", tasks:[
@@ -871,9 +877,9 @@
     ] },
     "2026-11-22": { focus:"PHYS242", tasks:[
       "Weeks 8–10: blackbody + Planck, Compton, Bohr model, matter waves, uncertainty",
-      "Problem Set 7",
+      "Problem Set 8",
     ], fixed:[
-      { text:"PHYS Problem Set 7 (due Mon)", date:"2026-11-23" },
+      { text:"PHYS Problem Set 8 (due Mon)", date:"2026-11-23" },
     ] },
     "2026-11-23": { focus:"MATH112", tasks:[
       "HW5–6 cold in writing",
@@ -907,7 +913,7 @@
     "2026-11-29": { focus:"MATH225", tasks:[
       "Weeks 5–7: complex numbers, constant-coefficient ODEs, undetermined coefficients (text 1.2, 6.4, 6.5, A5–A7)",
     ], fixed:[
-      { text:"PHYS Problem Set 8 (due Mon)", date:"2026-11-30" },
+      { text:"PHYS Problem Set 9 (due Mon)", date:"2026-11-30" },
     ] },
     "2026-11-30": { focus:"MATH225", tasks:[
       "Weeks 8–9: Laplace transform, partial fractions (text 7.3–7.5, A8–A9)",
