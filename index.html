@@ -129,6 +129,21 @@
     color:var(--surface); cursor:pointer;
   }
 
+  /* ---- backup (export / import local data) ---- */
+  .backup-box{
+    background:var(--surface); border:1px solid var(--line); border-radius:12px;
+    padding:14px 16px; margin-top:18px; font-size:13px;
+  }
+  .backup-box h3{font-family:"Fraunces",serif; font-size:15px; font-weight:600; margin:0 0 4px;}
+  .backup-box p{margin:0 0 10px; color:var(--muted);}
+  .backup-box button{
+    font-family:"Work Sans",sans-serif; font-size:12.5px; font-weight:600;
+    padding:7px 12px; border-radius:8px; border:1px solid var(--line); cursor:pointer; margin-right:6px;
+  }
+  .backup-box .primary{background:var(--class); color:var(--surface); border-color:var(--class);}
+  .backup-box .secondary{background:var(--surface); color:var(--ink);}
+  .backup-msg{margin-top:8px; font-size:12.5px; color:var(--muted);}
+
   .legend{
     display:flex; flex-wrap:wrap; gap:10px 18px; margin:0 0 22px;
     padding:12px 16px; background:var(--surface); border:1px solid var(--line); border-radius:10px;
@@ -482,6 +497,14 @@
 
   <div id="view-grades" hidden>
     <div class="gradeslist" id="gradeslist"></div>
+    <div class="backup-box">
+      <h3>Back up your data</h3>
+      <p>Your marks, predictions, targets and checkmarks are saved only in this browser. Export them to a file, then import that file on another device or browser.</p>
+      <button type="button" class="primary" id="exportBtn">Export</button>
+      <button type="button" class="secondary" id="importBtn">Import</button>
+      <input type="file" id="importFile" accept=".json,application/json" hidden>
+      <div class="backup-msg" id="backupMsg" role="status"></div>
+    </div>
   </div>
 </div>
 
@@ -1467,6 +1490,59 @@
 
     el.innerHTML = html;
   }
+
+  // ---- backup: export / import everything this site keeps in localStorage ----
+  // Every store above uses a "semcal-" key, so the backup is just those keys.
+  const BACKUP_PREFIX = "semcal-";
+  const BACKUP_FORMAT = "semcal-backup";
+  function backupMsg(text){ const el=document.getElementById("backupMsg"); if(el) el.textContent=text; }
+  function exportBackup(){
+    const data = {};
+    try{
+      for(let i=0;i<localStorage.length;i++){
+        const k = localStorage.key(i);
+        if(k && k.indexOf(BACKUP_PREFIX)===0) data[k] = localStorage.getItem(k);
+      }
+    }catch(e){ backupMsg("Couldn't read this browser's storage."); return; }
+    const payload = { format:BACKUP_FORMAT, version:1, exportedAt:new Date().toISOString(), data };
+    const blob = new Blob([JSON.stringify(payload,null,2)], { type:"application/json" });
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement("a");
+    a.href = url;
+    a.download = "semester-calendar-backup-"+new Date().toISOString().slice(0,10)+".json";
+    document.body.appendChild(a); a.click(); a.remove();
+    setTimeout(()=>URL.revokeObjectURL(url), 1000);
+    backupMsg("Exported "+Object.keys(data).length+" saved items.");
+  }
+  function importBackup(file){
+    const reader = new FileReader();
+    reader.onload = ()=>{
+      let payload;
+      try{ payload = JSON.parse(reader.result); }catch(e){ backupMsg("That file isn't a valid backup."); return; }
+      if(!payload || payload.format!==BACKUP_FORMAT || typeof payload.data!=="object" || !payload.data){
+        backupMsg("That file isn't a Semester Calendar backup."); return;
+      }
+      const keys = Object.keys(payload.data).filter(k=>k.indexOf(BACKUP_PREFIX)===0 && typeof payload.data[k]==="string");
+      if(!window.confirm("Replace the data in this browser with the backup from "+(payload.exportedAt||"").slice(0,10)+"? ("+keys.length+" items)")) return;
+      try{
+        const existing = [];
+        for(let i=0;i<localStorage.length;i++){ const k=localStorage.key(i); if(k && k.indexOf(BACKUP_PREFIX)===0) existing.push(k); }
+        existing.forEach(k=>localStorage.removeItem(k));
+        keys.forEach(k=>localStorage.setItem(k, payload.data[k]));
+      }catch(e){ backupMsg("Couldn't write to this browser's storage."); return; }
+      location.reload();
+    };
+    reader.onerror = ()=>backupMsg("Couldn't read that file.");
+    reader.readAsText(file);
+  }
+  (function wireBackup(){
+    const exp=document.getElementById("exportBtn"), imp=document.getElementById("importBtn"), file=document.getElementById("importFile");
+    if(exp) exp.addEventListener("click", exportBackup);
+    if(imp && file){
+      imp.addEventListener("click", ()=>file.click());
+      file.addEventListener("change", ()=>{ if(file.files && file.files[0]) importBackup(file.files[0]); file.value=""; });
+    }
+  })();
 
   function refreshAll(){
     render(currentWeekId);
