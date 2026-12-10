@@ -404,8 +404,10 @@
       crunch:false },
 
     { id:"w13", label:"Study week · Dec 7", range:"Dec 7–13", dates:weekDates(2026,11,7), noClasses:true,
-      note:"No classes except a <b>PHYS 242 extra review session</b> Tue Dec 8 — one hour in the lecture slot, one hour in the tutorial slot, run on the Wednesday schedule. Otherwise fully open for exam prep — see the catch-up plan for each day's focus.",
-      due:{}, overrides:[],
+      note:"No classes except a <b>PHYS 242 extra review session</b> Tue Dec 8 — one hour in the lecture slot, one hour in the tutorial slot, run on the Wednesday schedule. Otherwise fully open for exam prep — see the catch-up plan for each day's focus. <b>PHYS 242 Problem Set 9</b> was due Mon Dec 7 (11:59 PM); onQ still accepts late submissions until <b>Fri Dec 11, 11:59 PM</b>.",
+      due:{
+        Mon:[{text:"PHYS 242 Problem Set 9 due", weight:2}],
+      }, overrides:[],
       dayOverrides:[
         {day:"Tue", start:"12:20", end:"13:20", label:"PHYS 242 — Review Session (Lecture slot)", cat:"class", location:"Stirling Hall AUD"},
         {day:"Tue", start:"14:20", end:"15:20", label:"PHYS 242 — Review Session (Tutorial slot)", cat:"class", location:"Mackintosh-Corry Hall B201"},
@@ -820,9 +822,7 @@
         { label:"Problem Set 6", dueId:"due-w10-Mon-0", grade:75 },
         { label:"Problem Set 7", dueId:"due-w11-Mon-0", grade:100 },
         { label:"Problem Set 8", dueId:"due-w12-Mon-0" },
-        // Not yet posted on onQ as of Nov 28 — no due date yet, so it's
-        // tracked as a standalone item (like Participation) until it opens.
-        { label:"Problem Set 9", weight:2 },
+        { label:"Problem Set 9", dueId:"due-w13-Mon-0" },
       ]},
       { name:"Participation", items:[
         { label:"Participation", weight:5, grade:36 },
@@ -963,7 +963,9 @@
     "2026-12-11": { focus:"MATH112", tasks:[
       "Notes Ch 1–5: systems, subspaces, span, independence",
       "Redo HW1–4 cold",
-    ], fixed:[] },
+    ], fixed:[
+      { text:"PHYS Problem Set 9 — late submissions close tonight 11:59 PM (skip if already submitted)", date:"2026-12-11" },
+    ] },
     "2026-12-12": { focus:"BIOL102", tasks:[
       "Ch 14–15 Mendelian genetics + linkage (Coppard 14.1–15.5, Ch 14/15 practice questions)",
       "Ch 16–17 replication, transcription, translation (practice questions + answers)",
