@@ -952,60 +952,60 @@
     "2026-12-09": { focus:"BIOL102", tasks:[
       "All Regan slides, pass 2 + practice questions",
     ], fixed:[] },
-    // Dec 10-21 rebuilt (Update 4, Dec 9 evening): first-pass learning
-    // hadn't happened yet for any course, so this replaces the old Dec 10-21
-    // review/mock plan. ~10 h/day. Order follows exam dates and final-exam
-    // weight (MATH225 60%, MATH112 55%, COGS100 50%, PHYS242 45%, BIOL102 20%).
+    // Dec 10-21 rebuilt (Update 4, Dec 9) and rebalanced (Update 5, Dec 10):
+    // first-pass learning from scratch, ~10 h/day. Time follows the gap to
+    // each grade target (A in MATH 225/112, A- in BIOL/COGS, B+ in PHYS) —
+    // needed on finals: MATH225 A 78%, MATH112 A 85%, BIOL A- 68%,
+    // COGS A- 82%, PHYS B+ ~87%.
     "2026-12-10": { focus:"MATH225", tasks:[
       "First-order ODEs: linear, separable, exact (text 5.2–5.5, notes C1–C2, A1–A3)",
       "Constant-coefficient homogeneous ODEs + complex roots (text 6.2, 6.4, 1.2, 1.3, 1.6, A4–A5)",
     ], fixed:[] },
     "2026-12-11": { focus:"MATH112", tasks:[
-      "Notes Ch 1–5: systems, subspaces, span, independence",
+      "Notes, first half: systems, subspaces, span, independence",
       "Redo HW1–4 cold",
     ], fixed:[] },
-    "2026-12-12": { focus:"BIOL102", tasks:[
-      "Ch 14–15 Mendelian genetics + linkage (Coppard 14.1–15.5, Ch 14/15 practice questions)",
-      "Ch 16–17 replication, transcription, translation (practice questions + answers)",
+    "2026-12-12": { focus:"PHYS242", tasks:[
+      "Relativity weeks 1–3: frames, postulates, time dilation, length contraction (notes + PS1–2)",
+      "Relativity weeks 4–6: Lorentz transforms, intervals, Doppler, momentum + energy (PS3–4, redo midterm)",
     ], fixed:[] },
     "2026-12-13": { focus:"MATH225", tasks:[
-      "Undetermined coefficients (text 6.5, A5–A6)",
-      "Laplace transform: memorise the 8 formulas, partial fractions, solving IVPs (text 7.1, 7.3–7.5, A7–A9)",
+      "Undetermined coefficients (text 6.5, A5–A6) + Laplace: 8 formulas, partial fractions, IVPs (7.1, 7.3–7.5, A7–A9)",
+      "Eigenvalues, systems, matrix exponential (text 4.5, 9.2–9.4, A10–A11, Quiz 6)",
     ], fixed:[] },
-    "2026-12-14": { focus:"MATH112", tasks:[
-      "Notes Ch 6–8: kernel, image, rank–nullity, composition",
-      "Redo HW5–6 cold",
+    "2026-12-14": { focus:"BIOL102", tasks:[
+      "Ch 14–17: Mendelian genetics, linkage, replication, transcription + translation (practice Qs + answers)",
+      "Ch 18–20: gene regulation, viruses, biotech (PCR, cloning, sequencing, 5 genes on NCBI)",
     ], fixed:[] },
     "2026-12-15": {
-      am:{course:"BIOL102", task:"Ch 18–20: gene regulation, viruses, biotech (PCR, cloning, sequencing)"},
-      pm:{course:"BIOL102", task:"Biotech practice Qs + 5 genes on NCBI + Final Exam FAQs"},
+      am:{course:"BIOL102", task:"All practice Qs + Final Exam FAQs + forum clarifications"},
+      pm:{course:"COGS100", task:"Units 1–2: foundations, philosophy, psychology, neuroscience, linguistics, AI"},
       eve:{course:"BIOL102", task:"Light review, early night"},
     },
     "2026-12-16": {
-      pm:{course:"MATH225", task:"Eigenvalues + systems, matrix exponential (text 4.5, 9.2–9.4, A10–A11)"},
-      eve:{course:"MATH225", task:"Quiz 6 timed + redo weakest assignment"},
+      pm:{course:"MATH225", task:"Mock exam: Quizzes 1–6 timed"},
+      eve:{course:"MATH225", task:"Fix every mistake, weak spots"},
     },
-    "2026-12-17": {
-      am:{course:"MATH225", task:"Mock exam: Quizzes 1–6 timed"},
-      pm:{course:"MATH225", task:"Fix every mistake, weak spots"},
-      eve:{course:"MATH112", task:"Timed mock on HW1–6"},
-    },
+    "2026-12-17": { focus:"MATH112", tasks:[
+      "Notes, second half + HW5–8 (about 50% of the final is post-Quiz 3 material)",
+      "Timed mock on HW1–8",
+    ], fixed:[] },
     "2026-12-18": {
       am:{course:"MATH225", task:"Laplace formula + method drill"},
       eve:{course:"MATH112", task:"Weak spots from mock, light"},
     },
     "2026-12-19": {
-      pm:{course:"PHYS242", task:"Relativity weeks 1–6 (notes + PS1–4 solutions)"},
-      eve:{course:"PHYS242", task:"Redo midterm + 2024/2025 midterms"},
+      pm:{course:"PHYS242", task:"Quanta weeks 7–9: blackbody, photoelectric, Compton, Bohr (PS5–6)"},
+      eve:{course:"PHYS242", task:"Quanta weeks 10–12: matter waves, uncertainty, Schrödinger, wells (PS7–8)"},
     },
     "2026-12-20": { focus:"COGS100", tasks:[
-      "Units 1–5 full pass",
-      "Long-answer practice",
+      "Units 3–5: logic, rules, concepts, analogy, imagery, vision, memory, decision, emotion, cognitive models",
+      "Long-answer practice + full self-test",
     ], fixed:[] },
     "2026-12-21": {
-      am:{course:"PHYS242", task:"Quantum weeks 7–12 incl. Schrödinger + wells (PS5–8)"},
-      pm:{course:"PHYS242", task:"Past finals 2019/2023/2024 + final formula sheet"},
-      eve:{course:"COGS100", task:"Long answers, light"},
+      am:{course:"PHYS242", task:"Past final 2024 timed + review"},
+      pm:{course:"PHYS242", task:"Past finals 2023/2019 + formula sheet"},
+      eve:{course:"COGS100", task:"Light review, early night"},
     },
   };
 
@@ -1013,7 +1013,7 @@
   // revised up once the plan switched to one-focus-course-per-day, total
   // ~136h), shown as a target on the Progress tab — not derived from
   // STUDY_PLAN, just the planning estimate behind it.
-  const STUDY_PLAN_TARGETS = { MATH225:38, PHYS242:33, MATH112:28, COGS100:23, BIOL102:14 };
+  const STUDY_PLAN_TARGETS = { MATH225:25, PHYS242:26, MATH112:22, COGS100:14, BIOL102:16 };
 
   const data = { base, noClassDay, weeks, examDates, COURSE_NAMES, COURSE_COLOR, FINAL_WEIGHT, WEEKLY_HABITS, DAILY_HABITS, TASKS, GRADES, STUDY_PLAN, STUDY_PLAN_TARGETS };
   if (typeof module !== "undefined" && module.exports) module.exports = data;
