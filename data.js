@@ -952,52 +952,60 @@
     "2026-12-09": { focus:"BIOL102", tasks:[
       "All Regan slides, pass 2 + practice questions",
     ], fixed:[] },
+    // Dec 10-21 rebuilt (Update 4, Dec 9 evening): first-pass learning
+    // hadn't happened yet for any course, so this replaces the old Dec 10-21
+    // review/mock plan. ~10 h/day. Order follows exam dates and final-exam
+    // weight (MATH225 60%, MATH112 55%, COGS100 50%, PHYS242 45%, BIOL102 20%).
     "2026-12-10": { focus:"MATH225", tasks:[
-      "Full mock exam (3 h)",
-      "Weak spots",
+      "First-order ODEs: linear, separable, exact (text 5.2–5.5, notes C1–C2, A1–A3)",
+      "Constant-coefficient homogeneous ODEs + complex roots (text 6.2, 6.4, 1.2, 1.3, 1.6, A4–A5)",
     ], fixed:[] },
     "2026-12-11": { focus:"MATH112", tasks:[
-      "Full mock exam (3 h)",
-      "Weak spots",
+      "Notes Ch 1–5: systems, subspaces, span, independence",
+      "Redo HW1–4 cold",
     ], fixed:[] },
-    "2026-12-12": { focus:"PHYS242", tasks:[
-      "Quantum weeks 7–12 incl. Schrödinger + wells",
+    "2026-12-12": { focus:"BIOL102", tasks:[
+      "Ch 14–15 Mendelian genetics + linkage (Coppard 14.1–15.5, Ch 14/15 practice questions)",
+      "Ch 16–17 replication, transcription, translation (practice questions + answers)",
     ], fixed:[] },
-    "2026-12-13": { focus:"COGS100", tasks:[
-      "Units 3–5 + long-answer practice",
+    "2026-12-13": { focus:"MATH225", tasks:[
+      "Undetermined coefficients (text 6.5, A5–A6)",
+      "Laplace transform: memorise the 8 formulas, partial fractions, solving IVPs (text 7.1, 7.3–7.5, A7–A9)",
     ], fixed:[] },
-    "2026-12-14": { focus:"BIOL102", tasks:[
-      "Full review + Academic Integrity material",
+    "2026-12-14": { focus:"MATH112", tasks:[
+      "Notes Ch 6–8: kernel, image, rank–nullity, composition",
+      "Redo HW5–6 cold",
     ], fixed:[] },
-    "2026-12-15": { focus:"BIOL102", tasks:[
-      "Light review (am)",
-      "MATH 225 Laplace + systems (pm)",
-    ], fixed:[] },
-    // Dec 16-21 (unchanged — old am/pm/eve slot format)
+    "2026-12-15": {
+      am:{course:"BIOL102", task:"Ch 18–20: gene regulation, viruses, biotech (PCR, cloning, sequencing)"},
+      pm:{course:"BIOL102", task:"Biotech practice Qs + 5 genes on NCBI + Final Exam FAQs"},
+      eve:{course:"BIOL102", task:"Light review, early night"},
+    },
     "2026-12-16": {
-      pm:{course:"MATH225", task:"Review"},
-      eve:{course:"MATH225", task:"Review"},
+      pm:{course:"MATH225", task:"Eigenvalues + systems, matrix exponential (text 4.5, 9.2–9.4, A10–A11)"},
+      eve:{course:"MATH225", task:"Quiz 6 timed + redo weakest assignment"},
     },
     "2026-12-17": {
-      am:{course:"MATH225", task:"Mock exam"},
-      pm:{course:"MATH225", task:"Review errors"},
-      eve:{course:"MATH112", task:"Light"},
+      am:{course:"MATH225", task:"Mock exam: Quizzes 1–6 timed"},
+      pm:{course:"MATH225", task:"Fix every mistake, weak spots"},
+      eve:{course:"MATH112", task:"Timed mock on HW1–6"},
     },
     "2026-12-18": {
-      am:{course:"MATH225", task:"Formula drill"},
-      eve:{course:"MATH112", task:"Light"},
+      am:{course:"MATH225", task:"Laplace formula + method drill"},
+      eve:{course:"MATH112", task:"Weak spots from mock, light"},
     },
     "2026-12-19": {
-      eve:{course:"COGS100", task:"Flash review"},
+      pm:{course:"PHYS242", task:"Relativity weeks 1–6 (notes + PS1–4 solutions)"},
+      eve:{course:"PHYS242", task:"Redo midterm + 2024/2025 midterms"},
     },
-    "2026-12-20": {
-      am:{course:"COGS100", task:"Full review"},
-      pm:{course:"PHYS242", task:"Relativity"},
-    },
+    "2026-12-20": { focus:"COGS100", tasks:[
+      "Units 1–5 full pass",
+      "Long-answer practice",
+    ], fixed:[] },
     "2026-12-21": {
-      am:{course:"PHYS242", task:"Quantum + formula sheet"},
-      pm:{course:"COGS100", task:"Long answers"},
-      eve:{course:"PHYS242", task:"Light"},
+      am:{course:"PHYS242", task:"Quantum weeks 7–12 incl. Schrödinger + wells (PS5–8)"},
+      pm:{course:"PHYS242", task:"Past finals 2019/2023/2024 + final formula sheet"},
+      eve:{course:"COGS100", task:"Long answers, light"},
     },
   };
 
