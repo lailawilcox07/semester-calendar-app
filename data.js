@@ -973,39 +973,45 @@
       "Constant-coefficient ODEs incl. complex roots (text 6.2, 6.4, 1.3, 1.6, A4–A5)",
       "Undetermined coefficients (text 6.5, A5–A6) + Laplace basics: the 8 formulas (7.1, 7.3)",
     ], fixed:[] },
-    "2026-12-14": { focus:"BIOL102", tasks:[
-      "Ch 14–17: Mendelian genetics, linkage, replication, transcription + translation (practice Qs + answers)",
-      "Ch 18–20: gene regulation, viruses, biotech (PCR, cloning, sequencing, 5 genes on NCBI)",
-    ], fixed:[] },
+    // Update 7 (Dec 14, 2:20 pm): nothing from Dec 10-13 got done, so every
+    // course still starts from scratch. Rebuilt from now at ~12 h/day.
+    // Hours follow grade impact per % on each final (MATH112 55%, MATH225
+    // 60%, COGS 50%, PHYS 45%, BIOL 20%): BIOL ~13, MATH225 ~16,
+    // MATH112 ~16, PHYS ~19, COGS ~12.
+    "2026-12-14": {
+      pm:{course:"BIOL102", task:"Ch 14–17: Mendelian genetics, linkage, replication, transcription + translation (Coppard slides + practice Qs)"},
+      eve:{course:"BIOL102", task:"Ch 18–20: gene regulation (lac operon), viruses, biotech — PCR, primers, cloning, sequencing, 5 genes on NCBI"},
+    },
     "2026-12-15": {
-      am:{course:"BIOL102", task:"All practice Qs + Final Exam FAQs + forum clarifications"},
-      pm:{course:"MATH225", task:"Laplace: partial fractions, inverse transforms, solving IVPs (7.4–7.5, A7–A9)"},
-      eve:{course:"BIOL102", task:"Light review, early night"},
+      am:{course:"BIOL102", task:"All practice Qs + answers, Final Exam FAQs, forum clarifications"},
+      pm:{course:"MATH225", task:"First-order ODEs (5.2–5.5, A1–A3) + constant coefficients incl. complex roots (6.4, 1.6, A4–A5)"},
+      eve:{course:"BIOL102", task:"1 h light review (weakest chapter), then early night"},
     },
     "2026-12-16": {
-      pm:{course:"MATH225", task:"Eigenvalues, systems, matrix exponential (text 4.5, 9.2–9.4, A10–A11)"},
-      eve:{course:"MATH225", task:"Mock exam: Quizzes 1–6 timed"},
+      pm:{course:"MATH225", task:"Undetermined coefficients (6.5, A5–A6) + Laplace: 8 formulas, partial fractions, IVPs (7.1, 7.3–7.5, A7–A9)"},
+      eve:{course:"MATH225", task:"Eigenvalues, systems, matrix exponential (4.5, 9.2–9.4, A10–A11, Quiz 6)"},
     },
     "2026-12-17": { focus:"MATH112", tasks:[
-      "Notes, second half: kernel, image, rank–nullity + HW5–8 (about 50% of the final)",
-      "Timed mock on HW1–8",
+      "Notes first half: systems, subspaces, span, independence (definitions + how to prove with them) + redo HW1–4",
+      "Notes second half: kernel, image, rank–nullity + HW5–8 (about 50% of the final)",
     ], fixed:[] },
     "2026-12-18": {
-      am:{course:"MATH225", task:"Fix mock mistakes + Laplace formula drill"},
-      eve:{course:"MATH112", task:"Weak spots from mock, light"},
+      am:{course:"MATH225", task:"Timed mock from Quizzes 1–6, fix mistakes, Laplace formula drill"},
+      eve:{course:"MATH112", task:"Timed mock on HW1–8, weak spots, early night"},
     },
     "2026-12-19": {
+      pm:{course:"PHYS242", task:"Relativity weeks 1–3: postulates, time dilation, length contraction (notes + PS1–2)"},
+      eve:{course:"PHYS242", task:"Relativity weeks 4–6: Lorentz transforms, intervals, Doppler, momentum + energy (PS3–4)"},
+    },
+    "2026-12-20": {
+      am:{course:"COGS100", task:"Units 1–2 quick review, then Unit 3: logic, rules, concepts, analogies, images, connections, mental models"},
       pm:{course:"PHYS242", task:"Quanta weeks 7–9: blackbody, photoelectric, Compton, Bohr (PS5–6)"},
       eve:{course:"PHYS242", task:"Quanta weeks 10–12: matter waves, uncertainty, Schrödinger, wells (PS7–8)"},
     },
-    "2026-12-20": { focus:"COGS100", tasks:[
-      "Units 1–2 quick review, then Units 3–5: representations (logic → mental models), vision, memory, decision, emotion, cognitive models",
-      "Long-answer practice + full self-test",
-    ], fixed:[] },
     "2026-12-21": {
-      am:{course:"PHYS242", task:"Past final 2024 timed + review"},
-      pm:{course:"PHYS242", task:"Past finals 2023/2019 + formula sheet"},
-      eve:{course:"COGS100", task:"Long answers + key terms, early night"},
+      am:{course:"COGS100", task:"Units 4–5: vision, memory, decision, emotion, cognitive models + architectures"},
+      pm:{course:"COGS100", task:"Long-answer practice + full self-test"},
+      eve:{course:"PHYS242", task:"Past final 2024 timed + formula sheet; review 2023/2019 solutions"},
     },
   };
 
