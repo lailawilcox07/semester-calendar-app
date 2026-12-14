@@ -749,13 +749,13 @@
         { label:"Lab 2B", dueId:"due-w5-Thu-0", grade:100 },
         { label:"Lab 2C", dueId:"ov-w6|BIOL102|lab|BIOL 102 — Lab (Lab 2C)", grade:100 },
         { label:"Lab 3B", dueId:"ov-w8|BIOL102|lab|BIOL 102 — Lab (Lab 3B)", grade:83.33 },
-        { label:"Lab 4B", dueId:"ov-w11|BIOL102|lab|BIOL 102 — Lab (Lab 4B)" },
+        { label:"Lab 4B", dueId:"ov-w11|BIOL102|lab|BIOL 102 — Lab (Lab 4B)", grade:0 },
       ]},
       { name:"Lecture Quizzes", items:[
         { label:"Lecture Quiz 1", dueId:"due-w3-Fri-0", grade:95 },
         { label:"Lecture Quiz 2", dueId:"due-w6-Fri-0", grade:100 },
         { label:"Lecture Quiz 3", dueId:"due-w10-Fri-0", grade:89.5 },
-        { label:"Lecture Quiz 4", dueId:"due-w12-Fri-0" },
+        { label:"Lecture Quiz 4", dueId:"due-w12-Fri-0", grade:100 },
       ]},
       { name:"DSMs", items:[
         { label:"DSMs 1–7", dueId:"due-w3-Sat-0", grade:100 },
@@ -773,7 +773,8 @@
     COGS100: [
       { name:"Quizzes", items:[
         { label:"Quiz 1", dueId:"ov-w6|COGS100|quiz|COGS 100 — Quiz 1", grade:72.5 },
-        { label:"Quiz 2", dueId:"ov-w11|COGS100|quiz|COGS 100 — Quiz 2" },
+        // Inferred: onQ shows the Quizzes category at 80% with Quiz 1 at 72.5%.
+        { label:"Quiz 2", dueId:"ov-w11|COGS100|quiz|COGS 100 — Quiz 2", grade:87.5 },
       ]},
       { name:"Assignments/Tutorial", items:[
         { label:"Memory Test", dueId:"due-w8-Mon-0", grade:100 },
@@ -821,7 +822,7 @@
         { label:"Problem Set 5", dueId:"due-w9-Mon-0", grade:75 },
         { label:"Problem Set 6", dueId:"due-w10-Mon-0", grade:75 },
         { label:"Problem Set 7", dueId:"due-w11-Mon-0", grade:100 },
-        { label:"Problem Set 8", dueId:"due-w12-Mon-0" },
+        { label:"Problem Set 8", dueId:"due-w12-Mon-0", grade:100 },
         { label:"Problem Set 9", dueId:"due-w13-Mon-0" },
       ]},
       { name:"Participation", items:[
@@ -1004,7 +1005,7 @@
       eve:{course:"PHYS242", task:"Relativity weeks 4–6: Lorentz transforms, intervals, Doppler, momentum + energy (PS3–4)"},
     },
     "2026-12-20": {
-      am:{course:"COGS100", task:"Units 1–2 quick review, then Unit 3: logic, rules, concepts, analogies, images, connections, mental models"},
+      am:{course:"COGS100", task:"Unit 3: logic, rules, concepts, analogies, images, connections, mental models (final covers Units 3–5 only)"},
       pm:{course:"PHYS242", task:"Quanta weeks 7–9: blackbody, photoelectric, Compton, Bohr (PS5–6)"},
       eve:{course:"PHYS242", task:"Quanta weeks 10–12: matter waves, uncertainty, Schrödinger, wells (PS7–8)"},
     },
