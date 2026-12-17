@@ -988,31 +988,38 @@
       pm:{course:"MATH225", task:"First-order ODEs (5.2–5.5, A1–A3) + constant coefficients incl. complex roots (6.4, 1.6, A4–A5)"},
       eve:{course:"BIOL102", task:"1 h light review (weakest chapter), then early night"},
     },
+    // Update 8 (Dec 16, 10:20 pm): BIOL exam done; nothing studied since.
+    // The whole Dec 16 MATH 225 block is gone, so MATH 225 and MATH 112 now
+    // share Thu + Fri. Targets: MATH225 B+ 65 / A- 70, MATH112 B+ 70 / A- 76.
+    // MATH 112 is deliberately split across two sessions, not left to one
+    // exhausted block after the MATH 225 exam.
     "2026-12-16": {
-      pm:{course:"MATH225", task:"Undetermined coefficients (6.5, A5–A6) + Laplace: 8 formulas, partial fractions, IVPs (7.1, 7.3–7.5, A7–A9)"},
-      eve:{course:"MATH225", task:"Eigenvalues, systems, matrix exponential (4.5, 9.2–9.4, A10–A11, Quiz 6)"},
+      eve:{course:"MATH225", task:"Optional 1 h: first-order ODEs — separable + linear (integrating factor), text 5.2–5.4, A1. Skip it and sleep if you are done in."},
     },
-    "2026-12-17": { focus:"MATH112", tasks:[
-      "Notes first half: systems, subspaces, span, independence (definitions + how to prove with them) + redo HW1–4",
-      "Notes second half: kernel, image, rank–nullity + HW5–8 (about 50% of the final)",
-    ], fixed:[] },
+    "2026-12-17": {
+      am:{course:"MATH225", task:"First-order: separable, linear (integrating factor), exact (5.2–5.5, A1–A3) + constant coefficients incl. complex roots (6.2, 6.4, 1.3, 1.6, A4–A5)"},
+      pm:{course:"MATH225", task:"Undetermined coefficients (6.5, A5–A6) + Laplace: memorise the 8 formulas, partial fractions, solving IVPs (7.1, 7.3–7.5, A7–A9)"},
+      eve:{course:"MATH112", task:"Notes first half: systems, subspaces, span, independence — definitions + how to prove with them. Redo HW1–4 cold."},
+    },
     "2026-12-18": {
-      am:{course:"MATH225", task:"Timed mock from Quizzes 1–6, fix mistakes, Laplace formula drill"},
-      eve:{course:"MATH112", task:"Timed mock on HW1–8, weak spots, early night"},
+      am:{course:"MATH225", task:"Eigenvalues, systems, matrix exponential (4.5, 9.2–9.4, A10–A11), then a timed run of Quizzes 1–6 + Laplace formula drill"},
+      pm:{course:"MATH225", task:"EXAM 2–5 pm"},
+      eve:{course:"MATH112", task:"Notes second half: kernel, image, rank–nullity + HW5–8. This is about 50% of tomorrow's exam — highest priority of the night."},
     },
     "2026-12-19": {
+      am:{course:"MATH112", task:"7–8:30 am: fast pass on HW7–8 + the definitions. EXAM 9 am–12 pm."},
       pm:{course:"PHYS242", task:"Relativity weeks 1–3: postulates, time dilation, length contraction (notes + PS1–2)"},
-      eve:{course:"PHYS242", task:"Relativity weeks 4–6: Lorentz transforms, intervals, Doppler, momentum + energy (PS3–4)"},
+      eve:{course:"PHYS242", task:"Relativity weeks 4–6: Lorentz transforms, intervals, Doppler, momentum + energy (PS3–4, redo the midterm)"},
     },
     "2026-12-20": {
-      am:{course:"COGS100", task:"Unit 3: logic, rules, concepts, analogies, images, connections, mental models (final covers Units 3–5 only)"},
-      pm:{course:"PHYS242", task:"Quanta weeks 7–9: blackbody, photoelectric, Compton, Bohr (PS5–6)"},
-      eve:{course:"PHYS242", task:"Quanta weeks 10–12: matter waves, uncertainty, Schrödinger, wells (PS7–8)"},
+      am:{course:"COGS100", task:"Units 3–4: logic, rules, concepts, analogies, images, connections, mental models; vision, memory, decision (final covers Units 3–5 only)"},
+      pm:{course:"PHYS242", task:"Quanta weeks 7–9: blackbody, photoelectric, Compton, Bohr (PS5–6 + Qlicker Wk 9 questions)"},
+      eve:{course:"PHYS242", task:"Quanta weeks 10–12: matter waves, uncertainty, Schrödinger, wells (PS7–8 + Qlicker Wk 11–12 questions)"},
     },
     "2026-12-21": {
-      am:{course:"COGS100", task:"Units 4–5: vision, memory, decision, emotion, cognitive models + architectures"},
-      pm:{course:"COGS100", task:"Long-answer practice + full self-test"},
-      eve:{course:"PHYS242", task:"Past final 2024 timed + formula sheet; review 2023/2019 solutions"},
+      am:{course:"COGS100", task:"Unit 5: cognitive models, architectures + long-answer practice and a full self-test"},
+      pm:{course:"PHYS242", task:"Past final 2024 timed, then review 2023/2019 + the final formula sheet"},
+      eve:{course:"COGS100", task:"Light review: key terms + long-answer structure, early night"},
     },
   };
 
@@ -1020,7 +1027,7 @@
   // revised up once the plan switched to one-focus-course-per-day, total
   // ~136h), shown as a target on the Progress tab — not derived from
   // STUDY_PLAN, just the planning estimate behind it.
-  const STUDY_PLAN_TARGETS = { MATH225:25, PHYS242:26, MATH112:22, COGS100:14, BIOL102:16 };
+  const STUDY_PLAN_TARGETS = { MATH225:16, PHYS242:21, MATH112:11, COGS100:11, BIOL102:16 };
 
   const data = { base, noClassDay, weeks, examDates, COURSE_NAMES, COURSE_COLOR, FINAL_WEIGHT, WEEKLY_HABITS, DAILY_HABITS, TASKS, GRADES, STUDY_PLAN, STUDY_PLAN_TARGETS };
   if (typeof module !== "undefined" && module.exports) module.exports = data;
