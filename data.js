@@ -749,7 +749,7 @@
         { label:"Lab 2B", dueId:"due-w5-Thu-0", grade:100 },
         { label:"Lab 2C", dueId:"ov-w6|BIOL102|lab|BIOL 102 — Lab (Lab 2C)", grade:100 },
         { label:"Lab 3B", dueId:"ov-w8|BIOL102|lab|BIOL 102 — Lab (Lab 3B)", grade:83.33 },
-        { label:"Lab 4B", dueId:"ov-w11|BIOL102|lab|BIOL 102 — Lab (Lab 4B)", grade:0 },
+        { label:"Lab 4B", dueId:"ov-w11|BIOL102|lab|BIOL 102 — Lab (Lab 4B)", grade:100 },
       ]},
       { name:"Lecture Quizzes", items:[
         { label:"Lecture Quiz 1", dueId:"due-w3-Fri-0", grade:95 },
